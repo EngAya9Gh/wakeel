@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import Logo from '@/components/common/Logo';
 import prisma from '@/lib/prisma';
 import { COMPANY } from '@/lib/company';
+import TechProviderBadge from '@/components/common/TechProviderBadge';
 import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 
 export default async function Footer({ locale }: { locale: string }) {
@@ -138,6 +139,7 @@ export default async function Footer({ locale }: { locale: string }) {
                         <p style={{ color: '#94A3B8', fontWeight: 500, fontSize: '0.85rem' }}>
                             {isAr ? 'سجل تجاري' : 'CR'} {COMPANY.crNumber}
                         </p>
+                        <TechProviderBadge locale={locale} style={{ marginTop: '0.6rem', alignSelf: 'flex-start', fontSize: '0.85rem' }} />
                     </div>
                     <div style={{ display: 'flex', gap: '2rem' }}>
                         <a href={COMPANY.privacyUrl}>{isAr ? 'سياسة الخصوصية' : 'Privacy Policy'}</a>

@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import Image from 'next/image';
 import ProductsShowcase from '@/components/home/ProductsShowcase';
+import TechProviderBadge from '@/components/common/TechProviderBadge';
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -124,6 +125,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                                 {t('services')}
                             </Link>
                         </div>
+
+                        <TechProviderBadge locale={locale} style={{ marginTop: '36px' }} />
                     </div>
                 </div>
 
