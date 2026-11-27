@@ -6,6 +6,7 @@ import ImageSlider from '@/components/ui/ImageSlider';
 import MacbookMockup from '@/components/ui/MacbookMockup';
 import GooglePlayButton from '@/components/ui/GooglePlayButton';
 import WhatsAppScreens from '@/components/services/WhatsAppScreens';
+import MetaFloatCard from '@/components/common/MetaFloatCard';
 import { WHATSAPP_PLATFORM_URL } from '@/lib/links';
 import {
     CheckCircle, Zap, BarChart, Shield, Settings, MessageSquare, Globe, Fingerprint, MapPin,
@@ -321,9 +322,11 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
                             </Reveal>
                         </div>
 
-                        {/* Visual Side */}
+                        {/* Visual Side: the phone, with the Meta Tech Provider card floating on its outer corner */}
                         <div style={{ display: 'flex', justifyContent: 'center' }}>
                             <Reveal delay={200}>
+                                <div style={{ position: 'relative' }}>
+                                <MetaFloatCard locale={locale} />
                                 <div style={{
                                     position: 'relative',
                                     width: '320px',
@@ -440,6 +443,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
                                     </div>
                                     {/* Notch simulate */}
                                     <div style={{ position: 'absolute', top: 0, left: '50%', transform: 'translateX(-50%)', width: '100px', height: '24px', background: '#334155', borderBottomLeftRadius: '12px', borderBottomRightRadius: '12px' }} />
+                                </div>
                                 </div>
                             </Reveal>
                         </div>
