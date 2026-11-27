@@ -23,7 +23,7 @@ export default function MetaVerifiedMark({ height = 32 }: { height?: number }) {
                 viewBox="0 0 24 24"
                 width={tick}
                 height={tick}
-                style={{ position: 'absolute', insetInlineEnd: -Math.round(tick * 0.38), bottom: -Math.round(tick * 0.28) }}
+                style={{ position: 'absolute', insetInlineEnd: -Math.round(tick * 0.38), top: -Math.round(tick * 0.32) }}
             >
                 <path d={BADGE_PATH} fill="#0866FF" stroke="white" strokeWidth="2" strokeLinejoin="round" />
                 <path d="m9 12 2 2 4-4" fill="none" stroke="white" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
