@@ -696,6 +696,30 @@
     animation-delay: -3s;
 }
 
+/* Meta Tech Provider: a white card with Meta's mark above the text, floating beside the product */
+.floatMeta {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 22px 14px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.96);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(8, 102, 255, 0.18);
+    box-shadow: 0 24px 48px -16px rgba(8, 102, 255, 0.45);
+}
+
+.floatMeta .floatValue {
+    color: #0B1F3A;
+}
+
+.fcMeta {
+    top: -4%;
+    inset-inline-end: -4%;
+    animation-delay: -1.5s;
+}
+
 .scoreRing {
     position: relative;
     width: 48px;
@@ -743,7 +767,8 @@
     }
 
     .fcKpi,
-    .fcRated {
+    .fcRated,
+    .fcMeta {
         inset-inline-end: 0;
     }
 }
@@ -802,6 +827,11 @@
 
     .fcRated {
         bottom: -12px;
+    }
+
+    /* Phones: no room for a third card (the hero and the footer show the Meta badge) */
+    .fcMeta {
+        display: none;
     }
 }
 

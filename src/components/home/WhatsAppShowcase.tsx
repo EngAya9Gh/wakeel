@@ -10,6 +10,8 @@ import {
     RefreshCw, Shuffle, Sparkles, Star, Store, Ticket, Type, Users, Video, Wallet, Webhook, Workflow
 } from 'lucide-react';
 import styles from './products.module.css';
+import MetaVerifiedMark from '@/components/common/MetaVerifiedMark';
+import { techProviderText } from '@/components/common/TechProviderBadge';
 
 type Stat = { value: string; label: string };
 type Pillar = { title: string; desc: string };
@@ -46,6 +48,7 @@ export default async function WhatsAppShowcase({ locale }: { locale: string }) {
     const threads = (mockT.raw('inbox.threads') as Thread[]).slice(0, 3);
     const types = t.raw('types') as string[];
     const extras = t.raw('extras') as string[];
+    const metaBadge = techProviderText(locale);
 
     return (
         <section id="home-whatsapp" className={`${styles.darkSection} ${styles.anchor}`}>
@@ -108,6 +111,13 @@ export default async function WhatsAppShowcase({ locale }: { locale: string }) {
                             </div>
 
                             {/* Floating UI cards */}
+                            <div className={`${styles.floatCard} ${styles.floatMeta} ${styles.fcMeta}`}>
+                                <MetaVerifiedMark height={34} />
+                                <span>
+                                    <span className={styles.floatValue}>{metaBadge.title}</span>
+                                    <span className={styles.floatLabel}>{metaBadge.sub}</span>
+                                </span>
+                            </div>
                             <div className={`${styles.floatCard} ${styles.floatDark} ${styles.fcRoute}`} aria-hidden="true">
                                 <span className={styles.floatIcon} style={{ background: 'rgba(37, 211, 102, 0.15)', color: '#4ADE80' }}>
                                     <Shuffle size={18} />

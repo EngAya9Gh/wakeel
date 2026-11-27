@@ -1,30 +1,33 @@
-import { BadgeCheck } from 'lucide-react';
+import MetaVerifiedMark from './MetaVerifiedMark';
 
 // Wakeel's status with Meta: Tech Provider on the WhatsApp Business Platform (App Review approved
-// 2026-11-26). Text only, on purpose: Meta's logo needs Meta's written approval, and the "Meta Business
-// Partner" badge is reserved for Meta Business Partners (the Tech Partner tier).
+// 2026-11-26). The same wording is on provider.wakeel.cc. A compact pill for the hero and the footer;
+// the floating card beside the product is in components/home/WhatsAppShowcase.tsx.
+export const techProviderText = (locale: string) => (locale === 'ar'
+    ? { title: 'مزوّد تقني معتمد من Meta', sub: 'منصة واتساب للأعمال' }
+    : { title: 'Approved Meta Tech Provider', sub: 'WhatsApp Business Platform' });
+
 export default function TechProviderBadge({ locale, style }: { locale: string; style?: React.CSSProperties }) {
-    const isAr = locale === 'ar';
+    const text = techProviderText(locale);
     return (
         <div style={{
             display: 'inline-flex',
             alignItems: 'center',
-            gap: '10px',
-            padding: '8px 18px',
+            gap: '12px',
+            padding: '8px 18px 8px 14px',
             borderRadius: '100px',
-            background: 'rgba(255, 255, 255, 0.06)',
-            border: '1px solid rgba(255, 255, 255, 0.14)',
+            background: 'rgba(255, 255, 255, 0.07)',
+            border: '1px solid rgba(255, 255, 255, 0.16)',
             color: '#E2E8F0',
             fontSize: '0.9rem',
             fontWeight: 600,
             lineHeight: 1.4,
             ...style
         }}>
-            <BadgeCheck size={18} color="#34D399" aria-hidden="true" />
+            <MetaVerifiedMark height={18} />
             <span>
-                {isAr
-                    ? 'مزوّد تقني معتمد لدى Meta · منصة واتساب للأعمال'
-                    : 'Meta Tech Provider · WhatsApp Business Platform'}
+                <strong style={{ color: 'white', fontWeight: 800 }}>{text.title}</strong>
+                <span style={{ opacity: 0.75 }}> · {text.sub}</span>
             </span>
         </div>
     );
