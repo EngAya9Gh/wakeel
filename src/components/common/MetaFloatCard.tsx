@@ -3,7 +3,10 @@ import { techProviderText } from './TechProviderBadge';
 import styles from './MetaFloatCard.module.css';
 
 // Meta's mark with the verified tick and the Tech Provider line, floating beside a product mockup.
-// The parent must be position: relative; the card sits on its top outer corner (above it on phones).
+// Put it inside a wrapper with the class metaFloatAnchor: the card sits on the wrapper's top outer corner,
+// and on phones on its top edge (the wrapper then leaves room above for it).
+export const metaFloatAnchor = styles.anchor;
+
 export default function MetaFloatCard({ locale }: { locale: string }) {
     const text = techProviderText(locale);
     return (

@@ -1,4 +1,5 @@
 import MetaVerifiedMark from './MetaVerifiedMark';
+import styles from './TechProviderBadge.module.css';
 
 // Wakeel's status with Meta: Tech Provider on the WhatsApp Business Platform (App Review approved
 // 2026-11-26). The same wording is on provider.wakeel.cc. A compact pill for the hero and the footer;
@@ -25,9 +26,9 @@ export default function TechProviderBadge({ locale, style }: { locale: string; s
             ...style
         }}>
             <MetaVerifiedMark height={18} />
-            <span>
+            <span className={styles.text}>
                 <strong style={{ color: 'white', fontWeight: 800 }}>{text.title}</strong>
-                <span style={{ opacity: 0.75 }}> · {text.sub}</span>
+                <span className={styles.sub}>{text.sub}</span>
             </span>
         </div>
     );

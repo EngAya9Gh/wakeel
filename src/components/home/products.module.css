@@ -829,9 +829,51 @@
         bottom: -12px;
     }
 
-    /* Phones: no room for a third card (the hero and the footer show the Meta badge) */
+    /* The route card moves down so the Meta badge has the top edge */
+    .fcRoute {
+        top: auto;
+        bottom: 72px;
+    }
+
+    /* Phones: Meta's badge becomes a compact card floating on the window's top edge, with a light
+       sweeping across it */
     .fcMeta {
-        display: none;
+        top: 2px;
+        inset-inline: 0;
+        margin-inline: auto;
+        width: max-content;
+        max-width: none;
+        flex-direction: row;
+        gap: 10px;
+        padding-block: 9px;
+        padding-inline: 12px 16px;
+        border-radius: 16px;
+        text-align: start;
+        white-space: nowrap;
+        overflow: hidden;
+        box-shadow: 0 14px 34px -10px rgba(8, 102, 255, 0.6), 0 0 0 4px rgba(8, 102, 255, 0.1);
+    }
+
+    .fcMeta > :first-child {
+        zoom: 0.74;
+    }
+
+    .fcMeta::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.8) 50%, transparent 65%);
+        transform: translateX(-130%);
+        animation: metaShine 4.5s ease-in-out 1s infinite;
+        pointer-events: none;
+    }
+
+    .fcMeta .floatValue {
+        font-size: 0.8rem;
+    }
+
+    .fcMeta .floatLabel {
+        font-size: 0.68rem;
     }
 }
 
@@ -1842,6 +1884,16 @@
     }
 }
 
+@keyframes metaShine {
+    0%, 55% {
+        transform: translateX(-130%);
+    }
+
+    85%, 100% {
+        transform: translateX(130%);
+    }
+}
+
 @keyframes spin {
     to {
         transform: rotate(360deg);
@@ -1890,6 +1942,7 @@
 @media (prefers-reduced-motion: reduce) {
     .orbit,
     .floatCard,
+    .fcMeta::after,
     .typesTrack,
     .flowLine::after,
     .sourcesTargetIcon {

@@ -6,7 +6,7 @@ import ImageSlider from '@/components/ui/ImageSlider';
 import MacbookMockup from '@/components/ui/MacbookMockup';
 import GooglePlayButton from '@/components/ui/GooglePlayButton';
 import WhatsAppScreens from '@/components/services/WhatsAppScreens';
-import MetaFloatCard from '@/components/common/MetaFloatCard';
+import MetaFloatCard, { metaFloatAnchor } from '@/components/common/MetaFloatCard';
 import { WHATSAPP_PLATFORM_URL } from '@/lib/links';
 import {
     CheckCircle, Zap, BarChart, Shield, Settings, MessageSquare, Globe, Fingerprint, MapPin,
@@ -325,7 +325,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
                         {/* Visual Side: the phone, with the Meta Tech Provider card floating on its outer corner */}
                         <div style={{ display: 'flex', justifyContent: 'center' }}>
                             <Reveal delay={200}>
-                                <div style={{ position: 'relative' }}>
+                                <div className={metaFloatAnchor}>
                                 <MetaFloatCard locale={locale} />
                                 <div style={{
                                     position: 'relative',

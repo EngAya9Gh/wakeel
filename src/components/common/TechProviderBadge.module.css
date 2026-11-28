@@ -1,0 +1,20 @@
+/* "title · sub" on one line; on narrow phones the sub line goes under the title */
+.sub {
+    opacity: 0.75;
+}
+
+.sub::before {
+    content: '\00a0·\00a0';
+}
+
+@media (max-width: 480px) {
+    .text {
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+    }
+
+    .sub::before {
+        content: none;
+    }
+}
