@@ -624,12 +624,12 @@
     },
     "About": {
         "title": "About WakeeL",
-        "subtitle": "We build tools that turn every conversation into a sales opportunity and every customer into a lasting relationship: a Saudi-built suite that brings customer management and WhatsApp into one experience.",
+        "subtitle": "We build a smart CRM and an official WhatsApp business platform that help companies in Saudi Arabia and the Middle East turn every conversation into a sales opportunity, and every customer into a lasting relationship.",
         "story": "Our Story",
-        "storyContent": "WakeeL started with a simple question: why do sales opportunities get lost between an Excel sheet and a busy WhatsApp number? We saw companies across Saudi Arabia and the region managing customers in one place, conversations in another and their team in a third. So we built a suite that brings it all together: a smart mobile CRM that captures leads from your ad campaigns and scores them with AI, and a WhatsApp business platform that turns every conversation into a ticket with an owner and an outcome. The result: sales and support teams that move faster, know their customers better and never miss a message.",
+        "storyContent": "WakeeL began when we recognized a real gap in the market: businesses need a CRM that is powerful yet uncomplicated, and a WhatsApp channel that is fast, reliable and officially approved. So we engineered advanced solutions that combine performance with ease of use: a smart CRM that puts your customers and sales at your fingertips, and a WhatsApp business platform that turns every conversation into an opportunity. So you and your team can focus on what really matters: growing your business without limits.",
         "legal": "WakeeL is a brand and product of {company}, Commercial Registration No. {cr}, based in Riyadh.",
         "mission": "Our Mission",
-        "missionText": "To give every sales and support team in the region world-class tools: easy from day one, fully Arabic and connected to the channels their customers actually use, starting with WhatsApp.",
+        "missionText": "To empower businesses with advanced technology that simplifies managing customers and sales day by day, and ensures effective, reliable communication with every customer, on the channel they prefer: WhatsApp.",
         "meta": {
             "badge": "Meta Tech Provider",
             "title": "An approved Meta Tech Provider",
