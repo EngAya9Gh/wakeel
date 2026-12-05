@@ -1,10 +1,9 @@
 import { getTranslations } from 'next-intl/server';
 import PageHeader from '@/components/layout/PageHeader';
-import { Link } from '@/i18n/routing';
 import { COMPANY } from '@/lib/company';
-import { ArrowRight, BadgeCheck, Check, LayoutDashboard, MessageCircle } from 'lucide-react';
+import { BadgeCheck, Check } from 'lucide-react';
 
-const META_BLUE = '#0866FF';
+const BADGE_GREEN = '#34D399';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -29,10 +28,6 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         { key: 'partnership', icon: '🤜' }
     ];
 
-    const products = [
-        { key: 'crm', href: '/services#crm', icon: <LayoutDashboard size={26} />, gradient: 'linear-gradient(135deg, #FF6600, #FF8F3D)' },
-        { key: 'whatsapp', href: '/services#whatsappOtp', icon: <MessageCircle size={26} />, gradient: 'linear-gradient(135deg, #25D366, #128C7E)' }
-    ];
 
     return (
         <main style={{ paddingBottom: '160px' }}>
@@ -105,14 +100,14 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                                 gap: '8px',
                                 padding: '8px 16px',
                                 borderRadius: '100px',
-                                background: 'rgba(8, 102, 255, 0.16)',
-                                border: '1px solid rgba(8, 102, 255, 0.45)',
-                                color: '#9EC2FF',
+                                background: 'rgba(37, 211, 102, 0.12)',
+                                border: '1px solid rgba(37, 211, 102, 0.45)',
+                                color: BADGE_GREEN,
                                 fontWeight: '800',
                                 fontSize: '0.9rem',
                                 marginBottom: '24px'
                             }}>
-                                <BadgeCheck size={18} color={META_BLUE} /> {t('meta.badge')}
+                                <BadgeCheck size={18} color={BADGE_GREEN} /> {t('meta.badge')}
                             </span>
                             <h2 style={{ fontSize: 'clamp(1.9rem, 4vw, 2.75rem)', fontWeight: '900', lineHeight: 1.3, marginBottom: '20px' }}>
                                 {t('meta.title')}
@@ -143,7 +138,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                                         display: 'grid',
                                         placeItems: 'center',
                                         flexShrink: 0,
-                                        background: META_BLUE,
+                                        background: 'var(--color-primary)',
                                         color: 'white'
                                     }}>
                                         <Check size={18} strokeWidth={3} />
@@ -152,57 +147,6 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                                 </li>
                             ))}
                         </ul>
-                    </div>
-                </div>
-            </section>
-
-            {/* What we build */}
-            <section style={{ padding: 'clamp(70px, 10vw, 120px) 0 0' }}>
-                <div className="container">
-                    <div style={{ textAlign: 'center', marginBottom: 'clamp(36px, 6vw, 56px)' }}>
-                        <div style={{ color: 'var(--color-primary)', fontWeight: '800', letterSpacing: isAr ? 0 : '2px', textTransform: 'uppercase', marginBottom: '12px' }}>
-                            {t('build.label')}
-                        </div>
-                        <h2 style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', fontWeight: '900', color: 'var(--color-secondary)', lineHeight: 1.3 }}>
-                            {t('build.title')}
-                        </h2>
-                    </div>
-
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '28px' }}>
-                        {products.map((product) => (
-                            <Link key={product.key} href={product.href} className="glass-card" style={{
-                                padding: 'clamp(28px, 5vw, 44px)',
-                                borderRadius: '32px',
-                                border: '1px solid #F1F5F9',
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: '16px',
-                                textDecoration: 'none',
-                                color: 'inherit'
-                            }}>
-                                <span style={{
-                                    width: '56px',
-                                    height: '56px',
-                                    borderRadius: '18px',
-                                    display: 'grid',
-                                    placeItems: 'center',
-                                    color: 'white',
-                                    background: product.gradient
-                                }}>
-                                    {product.icon}
-                                </span>
-                                <h3 style={{ fontSize: '1.6rem', fontWeight: '900', color: 'var(--color-secondary)' }}>
-                                    {t(`build.${product.key}.name`)}
-                                </h3>
-                                <p style={{ color: 'var(--text-muted)', lineHeight: '1.8', fontSize: '1.05rem', fontWeight: '500', flex: 1 }}>
-                                    {t(`build.${product.key}.desc`)}
-                                </p>
-                                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', color: 'var(--color-primary)', fontWeight: '800' }}>
-                                    {t(`build.${product.key}.cta`)}
-                                    <ArrowRight size={18} style={{ transform: isAr ? 'scaleX(-1)' : undefined }} />
-                                </span>
-                            </Link>
-                        ))}
                     </div>
                 </div>
             </section>

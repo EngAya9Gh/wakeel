@@ -640,20 +640,6 @@
                 "Full compliance with WhatsApp Business policies"
             ]
         },
-        "build": {
-            "label": "What we build",
-            "title": "Two products that work as one team",
-            "crm": {
-                "name": "Wakeel CRM",
-                "desc": "A smart mobile CRM: leads arrive automatically from Meta and TikTok ads, AI scores every client, and appointments, invoices and tickets live in one place.",
-                "cta": "Explore the CRM"
-            },
-            "whatsapp": {
-                "name": "Wakeel WhatsApp",
-                "desc": "A WhatsApp business platform: a shared team inbox, tickets routed by shift, official Meta campaigns and a developer API.",
-                "cta": "Explore the platform"
-            }
-        },
         "team": "Meet the Experts",
         "values": {
             "title": "Our Values",
