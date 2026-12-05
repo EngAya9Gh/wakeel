@@ -22,8 +22,9 @@ export default async function PublicLayout({ children, params }: Props) {
                 {children}
             </main>
             <Footer locale={locale} />
-            {/* Website chat widget: loads after the page is idle and sits in the bottom-right corner */}
-            <Script src={WEBCHAT_WIDGET_SRC} data-id={WEBCHAT_WIDGET_ID} strategy="lazyOnload" />
+            {/* Website chat widget: loads as soon as the page is interactive (small, async, in its own shadow root)
+                and sits in the bottom-right corner */}
+            <Script src={WEBCHAT_WIDGET_SRC} data-id={WEBCHAT_WIDGET_ID} strategy="afterInteractive" />
         </>
     );
 }
