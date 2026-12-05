@@ -624,11 +624,36 @@
     },
     "About": {
         "title": "About WakeeL",
-        "subtitle": "Building advanced engineering solutions to empower businesses in Saudi Arabia and the region.",
+        "subtitle": "We build tools that turn every conversation into a sales opportunity and every customer into a lasting relationship: a Saudi-built suite that brings customer management and WhatsApp into one experience.",
         "story": "Our Story",
-        "storyContent": "WakeeL started by identifying a real gap in the market: companies need powerful yet uncomplicated management systems (CRM), and fast, reliable communication channels (WhatsApp API). So we decided to build advanced engineering solutions that combine performance and ease of use to enable limitless growth. WakeeL is a brand and product of Rushd AI Company (شركة رشد إيه أي), Commercial Registration No. 7053993619, based in Riyadh.",
+        "storyContent": "WakeeL started with a simple question: why do sales opportunities get lost between an Excel sheet and a busy WhatsApp number? We saw companies across Saudi Arabia and the region managing customers in one place, conversations in another and their team in a third. So we built a suite that brings it all together: a smart mobile CRM that captures leads from your ad campaigns and scores them with AI, and a WhatsApp business platform that turns every conversation into a ticket with an owner and an outcome. The result: sales and support teams that move faster, know their customers better and never miss a message.",
+        "legal": "WakeeL is a brand and product of {company}, Commercial Registration No. {cr}, based in Riyadh.",
         "mission": "Our Mission",
-        "missionText": "To empower businesses by providing cutting-edge technical tools that streamline daily management and ensure effective customer communication.",
+        "missionText": "To give every sales and support team in the region world-class tools: easy from day one, fully Arabic and connected to the channels their customers actually use, starting with WhatsApp.",
+        "meta": {
+            "badge": "Meta Tech Provider",
+            "title": "An approved Meta Tech Provider",
+            "desc": "WakeeL is an approved Tech Provider on Meta's WhatsApp Business Platform. We connect our customers' numbers directly to the official WhatsApp Cloud API, with no middlemen and no unofficial workarounds, so you get full stability, ban protection, approved templates and eligibility to apply for the Green Tick.",
+            "points": [
+                "Official number onboarding via Embedded Signup in minutes",
+                "Meta-approved messages and templates",
+                "Full compliance with WhatsApp Business policies"
+            ]
+        },
+        "build": {
+            "label": "What we build",
+            "title": "Two products that work as one team",
+            "crm": {
+                "name": "Wakeel CRM",
+                "desc": "A smart mobile CRM: leads arrive automatically from Meta and TikTok ads, AI scores every client, and appointments, invoices and tickets live in one place.",
+                "cta": "Explore the CRM"
+            },
+            "whatsapp": {
+                "name": "Wakeel WhatsApp",
+                "desc": "A WhatsApp business platform: a shared team inbox, tickets routed by shift, official Meta campaigns and a developer API.",
+                "cta": "Explore the platform"
+            }
+        },
         "team": "Meet the Experts",
         "values": {
             "title": "Our Values",
@@ -639,7 +664,7 @@
             "integrity": "Integrity",
             "integrityDesc": "Building trust through transparency and honesty.",
             "partnership": "Partnership",
-            "partnershipDesc": "Walking besides our clients every step of the journey."
+            "partnershipDesc": "Walking beside our clients every step of the journey."
         }
     },
     "HomeCTA": {
